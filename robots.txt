@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://algoretic.github.io/sitemap.xml
