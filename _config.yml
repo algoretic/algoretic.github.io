@@ -245,6 +245,12 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  # Sample CV files of the template (Albert Einstein). They cannot hold comments, so they are kept in the
+  # repo as a reference and only left out of the built site. Remove these lines when you bring the CV back.
+  - assets/json/resume.json
+  - assets/rendercv/rendercv_output/Albert_Einstein_CV.pdf
+  # Sample page linked from the commented-out einstein1920relativity entry in _bibliography/papers.bib.
+  - assets/html/relativity.html
   - _pages/cv.md
   - _pages/dropdown.md
   - _pages/news.md
@@ -364,8 +370,10 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  # Your name as it appears in papers.bib; matching authors are highlighted on the publications page.
+  # Sample values from the template, commented out. Uncomment and replace with your own.
+  # last_name: [Einstein]
+  # first_name: [Albert, A.]
 
   style: apa
   locale: en

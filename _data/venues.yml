@@ -1,9 +1,13 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# SAMPLE DATA, commented out: venues of the al-folio template's sample publications.
+# Kept as a reference. An entry here styles the `abbr` badge of a publication in _bibliography/papers.bib:
+# the key is the entry's `abbr` value, `url` links the badge and `color` sets its background.
 
-"PhysRev":
-  url: https://journals.aps.org/
+# "AJP":
+#   url: https://aapt.scitation.org/journal/ajp
+#   color: "#00369f"
 
-"Vision":
-  color: "#009f36"
+# "PhysRev":
+#   url: https://journals.aps.org/
+
+# "Vision":
+#   color: "#009f36"
