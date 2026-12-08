@@ -7,6 +7,8 @@ tags: comments
 categories: sample-posts external-services
 disqus_comments: true
 related_posts: false
+# Hidden: a sample post from the template, kept as a reference. Remove the next line to publish it.
+published: false
 ---
 
 This post shows how to add DISQUS comments.

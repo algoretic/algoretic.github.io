@@ -1,0 +1,17 @@
+---
+version: 1
+overrides:
+  _includes/footer.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _includes/footer.liquid
+    upstream_sha256: 65219faad5445eb4456649d77921acd07845875bbcad4fb8f33b12b3d52d96d2
+    local_sha256: 5c871c322d090e954debc3c7c204826584ee5455f0227869d1e6f415024899fc
+    acknowledged_at: "2026-12-07"
+  _includes/selected_papers.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _includes/selected_papers.liquid
+    upstream_sha256: 2ea68b7784ce9638aa1f4f81c4fd2508f05c315bad0cf6c63223fe526de1e364
+    local_sha256: a30ee14d12101842f89a61b7e40d02708dbd5d42d5f0dd8e84758144c7b053b2
+    acknowledged_at: "2026-12-08"

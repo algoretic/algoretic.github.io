@@ -11,6 +11,8 @@ images:
   photoswipe: true
   spotlight: true
   venobox: true
+# Hidden: a sample post from the template, kept as a reference. Remove the next line to publish it.
+published: false
 ---
 
 The images in this post are all zoomable, arranged into different mini-galleries using different libraries.

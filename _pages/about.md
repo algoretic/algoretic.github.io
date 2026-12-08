@@ -2,11 +2,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: "Graduate Student • Previously: <a href='https://apogee-research.com/'>Apogee Research</a> / <a href='https://www.peraton.com/'>Peraton Corporation</a> • GSD"
 
 profile:
   align: right
-  # image: prof_pic.jpg # the template's sample photo; replace assets/img/prof_pic.jpg with your own and uncomment
+  image: profile.jpg # a file in assets/img/ (prof_pic.jpg there is the template's sample photo)
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Room 432</p>
@@ -27,8 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Ph.D. student at Virginia Polytechnic Institute and State University, advised by [T. M. Murali](https://bioinformatics.cs.vt.edu/~murali/).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research is driven by a central question: How can researchers utilize LLMs while retaining the skills and traits that make humans good scientists? I view LLMs as powerful tools and partners in science that should extend anthropic capabilities, without eroding or replacing them. I am working on two projects: a multi-agent system to generate interfaces between benchmarks and algorithm implementations, and a gene regulatory network benchmark for evaluating supervised algorithms. I am also interested in mechanism design, skills and toolsets for effective human-agent collaboration, and building software for researchers.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+At Apogee Research, I worked on fast-paced research projects for government customers. I built decoupled applications that compile and alter C++ binaries at runtime, designed and implemented algorithms that utilize heterogeneous data in feedback control systems, and was the first engineer to work with SymLang, a novel programming language still in development. I made core contributions to several Phase I and II projects that directly produced their key results and contract renewals.

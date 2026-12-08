@@ -7,8 +7,16 @@ nav_order: 5
 collection: books
 ---
 
-> What an astonishing thing a book is. It's a flat object made from a tree with flexible parts on which are imprinted lots of funny dark squiggles. But one glance at it and you're inside the mind of another person, maybe somebody dead for thousands of years. Across the millennia, an author is speaking clearly and silently inside your head, directly to you. Writing is perhaps the greatest of human inventions, binding together people who never knew each other, citizens of distant epochs. Books break the shackles of time. A book is proof that humans are capable of working magic.
+> “Books ought to have good endings. How would this do: and they all settled down and lived together happily ever after?”
 >
-> -- Carl Sagan, Cosmos, Part 11: The Persistence of Memory (1980)
+> — J.R.R. Tolkien, _The Fellowship of the Ring_
 
 ## Books that I am reading, have read, or will read
+
+{% if site.books.size == 0 %}
+
+<!-- Shown only while _books/ has no published entries; the covers replace it automatically. -->
+
+🔨 In progress
+
+{% endif %}

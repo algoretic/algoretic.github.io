@@ -1,0 +1,34 @@
+{% comment %}
+  Local override of the theme's footer (al_folio_core: _includes/footer.liquid).
+  This file renders nothing, so no page has a footer.
+
+  To get the theme's footer back, delete this file. To write your own footer instead, put the markup
+  below this comment. The theme's original markup is kept here as a reference:
+
+  {% capture footer_contents %}
+    &copy; Copyright {{ site.time | date: '%Y' }}
+    {{ site.first_name }}
+    {{ site.middle_name }}
+    {{ site.last_name }}. {{ site.footer_text }}
+    {% if site.impressum_path %}
+      <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
+    {% endif %}
+    {% if site.last_updated %}
+      Last updated: {{ 'now' | date: '%B %d, %Y' }}.
+    {% endif %}
+  {% endcapture %}
+
+  {% if site.footer_fixed %}
+    <footer class="fixed-bottom" role="contentinfo">
+      <div class="container mt-0">
+        {{ footer_contents }}
+      </div>
+    </footer>
+  {% else %}
+    <footer class="sticky-bottom mt-5" role="contentinfo">
+      <div class="container">
+        {{ footer_contents }}
+      </div>
+    </footer>
+  {% endif %}
+{% endcomment %}

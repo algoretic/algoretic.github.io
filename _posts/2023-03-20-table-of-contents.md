@@ -9,6 +9,8 @@ giscus_comments: true
 related_posts: false
 toc:
   beginning: true
+# Hidden: a sample post from the template, kept as a reference. Remove the next line to publish it.
+published: false
 ---
 
 This post shows how to add a table of contents in the beginning of the post.

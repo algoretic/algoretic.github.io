@@ -9,12 +9,25 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
+{% comment %} The list is captured first, so the page can tell whether there is anything to show. {% endcomment %}
+{% capture publications_list %}{% bibliography %}{% endcapture %}
+
+{% if publications_list contains '<li' %}
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}
 
 <div class="publications">
 
-{% bibliography %}
+{{ publications_list }}
 
 </div>
+
+{% else %}
+
+<!-- Shown only while _bibliography/papers.bib has no entries; the list above replaces it automatically. -->
+
+<p>🔨 In progress</p>
+
+{% endif %}

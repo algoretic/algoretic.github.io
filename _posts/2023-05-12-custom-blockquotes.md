@@ -7,6 +7,8 @@ tags: formatting blockquotes
 categories: sample-posts
 giscus_comments: true
 related_posts: true
+# Hidden: a sample post from the template, kept as a reference. Remove the next line to publish it.
+published: false
 ---
 
 This post shows how to add custom styles for blockquotes. Based on [jekyll-gitbook](https://github.com/sighingnow/jekyll-gitbook) implementation.

@@ -9,6 +9,8 @@ thumbnail: assets/img/9.jpg
 images:
   compare: true
   slider: true
+# Hidden: a sample post from the template, kept as a reference. Remove the next line to publish it.
+published: false
 ---
 
 This is an example post with advanced image components.
