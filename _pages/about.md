@@ -9,7 +9,6 @@ profile:
   image: profile.jpg # a file in assets/img/ (prof_pic.jpg there is the template's sample photo)
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Room 432</p>
     <p>727 Prices Fork Rd.</p>
     <p>Blacksburg, VA 24060</p>
 

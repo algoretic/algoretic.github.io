@@ -4,7 +4,7 @@
 # cv_pdf: /assets/pdf/example_pdf.pdf # path to your CV PDF file
 email: alexmorin@vt.edu # your email address
 # inspirehep_id: 1010907 # Inspire HEP author ID (sample value: the template's Einstein profile)
-rss_icon: true # comment this line to hide the RSS icon
+# rss_icon: true # uncomment this line to show the RSS icon
 # scholar_userid: qc6CJjYAAAAJ # your Google Scholar ID (sample value: the template's Einstein profile)
 x_username: algoretic # your X (Twitter) handle, without the @
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
